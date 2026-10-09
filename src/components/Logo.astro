@@ -1,6 +1,6 @@
 ---
-// Ninja bee: a bee body with a headband and eyes peeking over it.
-// Pure SVG so it inherits currentColor and scales without image assets.
+// Ninja bee: a honeycomb cell wearing a ninja mask, with bee stripes below.
+// Pure SVG so it follows currentColor and the accent token in both themes.
 ---
 <svg
   class="logo"
@@ -10,22 +10,18 @@
   aria-labelledby="logo-title"
 >
   <title id="logo-title">abelhaninja</title>
-  <!-- wings -->
-  <ellipse cx="72" cy="78" rx="30" ry="18" fill="currentColor" opacity=".18" transform="rotate(-25 72 78)" />
-  <ellipse cx="128" cy="78" rx="30" ry="18" fill="currentColor" opacity=".18" transform="rotate(25 128 78)" />
-  <!-- body -->
-  <ellipse cx="100" cy="118" rx="44" ry="56" fill="currentColor" />
+  <!-- hexagon cell -->
+  <path d="M100 18 L168 58 L168 142 L100 182 L32 142 L32 58 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round" />
   <!-- stripes -->
-  <rect x="56" y="104" width="88" height="12" fill="var(--accent)" />
-  <rect x="58" y="132" width="84" height="12" fill="var(--accent)" />
-  <!-- ninja headband -->
-  <rect x="58" y="76" width="84" height="18" rx="9" fill="var(--accent)" />
-  <path d="M142 85 l24 -14 l-6 18 l10 10 z" fill="var(--accent)" />
+  <path d="M46 118 H154" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" />
+  <path d="M58 144 H142" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" />
+  <!-- mask band -->
+  <path d="M40 72 H160" stroke="currentColor" stroke-width="30" stroke-linecap="round" />
+  <!-- headband tails -->
+  <path d="M166 66 q22 -14 30 -4 q-14 2 -24 14 M166 80 q24 6 26 20 q-14 -6 -26 -4" fill="currentColor" />
   <!-- eyes -->
-  <circle cx="84" cy="85" r="5" fill="currentColor" />
-  <circle cx="116" cy="85" r="5" fill="currentColor" />
-  <!-- stinger -->
-  <path d="M100 174 l-6 -8 h12 z" fill="currentColor" />
+  <circle cx="82" cy="72" r="6" fill="var(--accent)" />
+  <circle cx="118" cy="72" r="6" fill="var(--accent)" />
 </svg>
 
 <style>
