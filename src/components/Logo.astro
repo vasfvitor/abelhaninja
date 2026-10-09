@@ -1,0 +1,37 @@
+---
+// Ninja bee: a bee body with a headband and eyes peeking over it.
+// Pure SVG so it inherits currentColor and scales without image assets.
+---
+<svg
+  class="logo"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 200 200"
+  role="img"
+  aria-labelledby="logo-title"
+>
+  <title id="logo-title">abelhaninja</title>
+  <!-- wings -->
+  <ellipse cx="72" cy="78" rx="30" ry="18" fill="currentColor" opacity=".18" transform="rotate(-25 72 78)" />
+  <ellipse cx="128" cy="78" rx="30" ry="18" fill="currentColor" opacity=".18" transform="rotate(25 128 78)" />
+  <!-- body -->
+  <ellipse cx="100" cy="118" rx="44" ry="56" fill="currentColor" />
+  <!-- stripes -->
+  <rect x="56" y="104" width="88" height="12" fill="var(--accent)" />
+  <rect x="58" y="132" width="84" height="12" fill="var(--accent)" />
+  <!-- ninja headband -->
+  <rect x="58" y="76" width="84" height="18" rx="9" fill="var(--accent)" />
+  <path d="M142 85 l24 -14 l-6 18 l10 10 z" fill="var(--accent)" />
+  <!-- eyes -->
+  <circle cx="84" cy="85" r="5" fill="currentColor" />
+  <circle cx="116" cy="85" r="5" fill="currentColor" />
+  <!-- stinger -->
+  <path d="M100 174 l-6 -8 h12 z" fill="currentColor" />
+</svg>
+
+<style>
+  .logo {
+    width: clamp(120px, 30vw, 220px);
+    height: auto;
+    color: var(--fg);
+  }
+</style>
