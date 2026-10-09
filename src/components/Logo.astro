@@ -1,6 +1,6 @@
 ---
-// Ninja bee: a honeycomb cell wearing a ninja mask, with bee stripes below.
-// Pure SVG so it follows currentColor and the accent token in both themes.
+// Same mark as public/favicon.svg: a filled honeycomb cell wearing a ninja mask.
+// Colours are fixed so it matches the favicon in both themes.
 ---
 <svg
   class="logo"
@@ -10,24 +10,17 @@
   aria-labelledby="logo-title"
 >
   <title id="logo-title">abelhaninja</title>
-  <!-- hexagon cell -->
-  <path d="M100 18 L168 58 L168 142 L100 182 L32 142 L32 58 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round" />
-  <!-- stripes -->
-  <path d="M46 118 H154" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" />
-  <path d="M58 144 H142" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" />
-  <!-- mask band -->
-  <path d="M40 72 H160" stroke="currentColor" stroke-width="30" stroke-linecap="round" />
-  <!-- headband tails -->
-  <path d="M166 66 q22 -14 30 -4 q-14 2 -24 14 M166 80 q24 6 26 20 q-14 -6 -26 -4" fill="currentColor" />
-  <!-- eyes -->
-  <circle cx="82" cy="72" r="6" fill="var(--accent)" />
-  <circle cx="118" cy="72" r="6" fill="var(--accent)" />
+  <path d="M100 18 L168 58 L168 142 L100 182 L32 142 L32 58 Z" fill="#f0c23b" stroke="#1a1a1a" stroke-width="14" stroke-linejoin="round" />
+  <path d="M46 118 H154" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round" />
+  <path d="M58 144 H142" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round" />
+  <path d="M40 72 H160" stroke="#1a1a1a" stroke-width="32" stroke-linecap="round" />
+  <circle cx="82" cy="72" r="7" fill="#f0c23b" />
+  <circle cx="118" cy="72" r="7" fill="#f0c23b" />
 </svg>
 
 <style>
   .logo {
     width: clamp(120px, 30vw, 220px);
     height: auto;
-    color: var(--fg);
   }
 </style>
