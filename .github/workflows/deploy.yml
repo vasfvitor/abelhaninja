@@ -21,7 +21,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: withastro/action@v3
         with:
-          package-manager: pnpm@latest
+          # Pinned to the version that writes the lockfile here. A newer pnpm refuses packages less than a day old,
+          # which failed the first deploy (2026-10-09).
+          package-manager: pnpm@10.22.0
 
   deploy:
     needs: build
